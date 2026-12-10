@@ -7,10 +7,10 @@
 
 ## 1. Current Project State
 
-- **Active Phase:** Phase 1 & Module 1 (**Complete — Scaffolding, Core Types/Config, and `01-diff-ast`**)
-- **Next Phase:** Module 2 (`src/modules/02-mutant-generator/`) & Module 3 (`src/modules/03-filter-prioritizer/`)
-- **Code Status:** Core scaffolding (`package.json`, `tsconfig.json`, `vitest.config.ts`, `src/core/types/domain.ts`, `src/core/config/`) and Module 1 (`src/modules/01-diff-ast/`) implemented with 13 passing unit/integration tests.
-- **Last Updated:** 2026-12-10T20:02:00+05:30
+- **Active Phase:** Module 2 (**Complete — `02-mutant-generator`**)
+- **Next Phase:** Module 3 (`src/modules/03-filter-prioritizer/`)
+- **Code Status:** Core scaffolding, Module 1 (`01-diff-ast`), and Module 2 (`02-mutant-generator`) implemented with 21 passing unit/integration tests.
+- **Last Updated:** 2026-12-10T20:52:00+05:30
 
 ---
 
@@ -36,10 +36,9 @@
 
 ## 4. Immediate Next Steps (When Resuming)
 
-1. Implement **Module 2** (`src/modules/02-mutant-generator/`) with unit tests (`AOR`, `ROR`, `LCR`, `UOI`, `SBR`, `BOUNDARY` + deterministic SHA-256 IDs).
-2. Implement **Module 3** (`src/modules/03-filter-prioritizer/`) with unit tests (recursive arid-node detector, deduplicator, Google TSE 2021 cold start, history store, per-line cap).
-3. Implement **Module 4** (`src/modules/04-test-selector/`) and **Module 5** (`src/modules/05-runner-reporter/`) with unit & integration tests.
-4. Wire `src/core/engine.ts`, `src/core/cli.ts`, and `src/core/index.ts`.
+1. Implement **Module 3** (`src/modules/03-filter-prioritizer/`) with unit tests (recursive arid-node detector, deduplicator, Google TSE 2021 cold start, history store, per-line cap).
+2. Implement **Module 4** (`src/modules/04-test-selector/`) and **Module 5** (`src/modules/05-runner-reporter/`) with unit & integration tests.
+3. Wire `src/core/engine.ts`, `src/core/cli.ts`, and `src/core/index.ts`.
 
 ---
 

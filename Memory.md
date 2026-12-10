@@ -68,3 +68,4 @@
 - **Fixed** stale hardcoded links in `Context.md`, `Memory.md`, and `docs/staruml/analysis-report.md`, and synced `docs/staruml/Project-UML.mdj` component/artifact labels with `src/core/` and `src/modules/01..05`.
 - **Scaffolded** Phase 1 (`package.json`, `tsconfig.json`, `vitest.config.ts`, `src/core/types/domain.ts`, `src/core/config/schema.ts`, `src/core/config/loader.ts`).
 - **Implemented** Module 1 (`src/modules/01-diff-ast/`: `gitDiff.ts`, `fileFilter.ts`, `astParser.ts`, `lineMapper.ts`, `index.ts`) with 13 passing tests under `tests/unit/01-diff-ast/`.
+- **Implemented** Module 2 (`src/modules/02-mutant-generator/`: `operators/{types,aor,ror,lcr,uoi,sbr,boundary}.ts`, `registry.ts`, `generator.ts`, `index.ts`) with 8 new tests (21 total passing) under `tests/unit/02-mutant-generator/`.
