@@ -16304,7 +16304,7 @@
               "_parent": {
                 "$ref": "AAAAAAUcMP/am/hEVq98w="
               },
-              "name": "GitHub Action Entrypoint (src/index.ts)",
+              "name": "GitHub Action (src/core/index.ts)",
               "ownedElements": [
                 {
                   "_type": "UMLDependency",
@@ -16327,7 +16327,7 @@
               "_parent": {
                 "$ref": "AAAAAAUcMP/am/hEVq98w="
               },
-              "name": "Local CLI Entrypoint (src/cli.ts)",
+              "name": "Local CLI (src/core/cli.ts)",
               "ownedElements": [
                 {
                   "_type": "UMLDependency",
@@ -16373,7 +16373,7 @@
               "_parent": {
                 "$ref": "AAAAAAUcMP/am/hEVq98w="
               },
-              "name": "Mutation Engine Core (src/engine.ts)",
+              "name": "Engine Core (src/core/engine.ts)",
               "ownedElements": [
                 {
                   "_type": "UMLDependency",
@@ -16448,7 +16448,7 @@
               "_parent": {
                 "$ref": "AAAAAAUcMP/am/hEVq98w="
               },
-              "name": "Diff & AST Analyzer (src/diff + src/ast)",
+              "name": "Diff & AST (01-diff-ast)",
               "ownedElements": []
             },
             {
@@ -16457,7 +16457,7 @@
               "_parent": {
                 "$ref": "AAAAAAUcMP/am/hEVq98w="
               },
-              "name": "Mutant Generator & Filter (src/mutator + src/filter)",
+              "name": "Generator & Filter (02 + 03)",
               "ownedElements": []
             },
             {
@@ -16466,7 +16466,7 @@
               "_parent": {
                 "$ref": "AAAAAAUcMP/am/hEVq98w="
               },
-              "name": "Coverage & Test Selector (src/coverage)",
+              "name": "Test Selector (04-test-selector)",
               "ownedElements": []
             },
             {
@@ -16475,7 +16475,7 @@
               "_parent": {
                 "$ref": "AAAAAAUcMP/am/hEVq98w="
               },
-              "name": "Parallel Sandbox Runner (src/runner)",
+              "name": "Sandbox Runner (05-runner)",
               "ownedElements": []
             },
             {
@@ -16484,7 +16484,7 @@
               "_parent": {
                 "$ref": "AAAAAAUcMP/am/hEVq98w="
               },
-              "name": "PR Reporter & History (src/reporter + src/history)",
+              "name": "PR Reporter & History (05 + 03)",
               "ownedElements": []
             }
           ]
@@ -18157,7 +18157,7 @@
                   "_parent": {
                     "$ref": "AAAAAAmqWZaTvv4U3ACat="
                   },
-                  "name": "Local CLI (src/cli.ts)"
+                  "name": "Local CLI (src/core/cli.ts)"
                 },
                 {
                   "_type": "UMLArtifact",

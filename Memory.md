@@ -10,7 +10,7 @@
 - **Project:** Diff-Aware Mutation Testing for JavaScript/TypeScript Pull Requests with Mutant Filtering and Review Comments
 - **Team:** Batch 8 — Sri Balaji V (`231061101511`), Sudeep Krishna V (`231061101517`), Dept. of CSE
 - **Guide / Coordinators:** Mrs. Menaga (Guide), Mr. Saravanan Elumalai, Dr. T Kumanan
-- **Primary Base Paper:** Petrović, Ivanković, Fraser & Just, *"Practical Mutation Testing at Scale: A View from Google,"* IEEE TSE, 2021 ([practical_mutation_testing_tse_2021 BASE PAPER.pdf](file:///C:/Users/sukri/Desktop/Sudee/SEM%207/final-year-project/practical_mutation_testing_tse_2021%20BASE%20PAPER.pdf)).
+- **Primary Base Paper:** Petrović, Ivanković, Fraser & Just, *"Practical Mutation Testing at Scale: A View from Google,"* IEEE TSE, 2021 ([practical_mutation_testing_tse_2021 BASE PAPER.pdf](./practical_mutation_testing_tse_2021%20BASE%20PAPER.pdf)).
 - **Supporting Literature:** Petrović & Ivanković (ICSE-SEIP 2018), Beller et al. (Facebook, 2021), Jia & Harman (IEEE TSE 2011), Zhang et al. (ISSTA 2012), StrykerJS Incremental Mode docs.
 
 ---
@@ -63,3 +63,8 @@
 - **Refactored** `Architecture.md` (v1.1) to formally split the project into **5 Core Modules** (`01-diff-ast`, `02-mutant-generator`, `03-filter-prioritizer`, `04-test-selector`, `05-runner-reporter`) under `src/modules/` plus shared `src/core/`, without writing any source code (still in design phase).
 - **Updated** `Memory.md` (added `ADR-006`) and `Context.md`.
 - **Initialized** Git repository on `main` with `.gitignore` and pushed all design documents, proposals, base paper, and StarUML models to `https://github.com/su-dee/mutation-testing.git`.
+
+### Session 3 — 2026-12-10
+- **Fixed** stale hardcoded links in `Context.md`, `Memory.md`, and `docs/staruml/analysis-report.md`, and synced `docs/staruml/Project-UML.mdj` component/artifact labels with `src/core/` and `src/modules/01..05`.
+- **Scaffolded** Phase 1 (`package.json`, `tsconfig.json`, `vitest.config.ts`, `src/core/types/domain.ts`, `src/core/config/schema.ts`, `src/core/config/loader.ts`).
+- **Implemented** Module 1 (`src/modules/01-diff-ast/`: `gitDiff.ts`, `fileFilter.ts`, `astParser.ts`, `lineMapper.ts`, `index.ts`) with 13 passing tests under `tests/unit/01-diff-ast/`.

@@ -1,0 +1,34 @@
+{
+  "name": "diff-mutate",
+  "version": "0.1.0",
+  "description": "Diff-Aware Mutation Testing for JavaScript/TypeScript Pull Requests with Mutant Filtering and Review Comments",
+  "main": "dist/core/index.js",
+  "bin": {
+    "diff-mutate": "dist/core/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "mutation-testing",
+    "github-actions",
+    "typescript",
+    "javascript",
+    "pull-request",
+    "ast"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "typescript": "^5.7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "vitest": "^3.0.0"
+  }
+}

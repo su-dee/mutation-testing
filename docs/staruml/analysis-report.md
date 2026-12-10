@@ -9,7 +9,7 @@
 ## 1. Current Implementation Status
 
 > [!NOTE]
-> **No application source code exists yet.** The repository is currently in **Phase 0 (System Design & Specification)**, defined by [PRD.md](file:///C:/Users/sukri/Desktop/Sudee/SEM%207/final-year-project/PRD.md), [Architecture.md](file:///C:/Users/sukri/Desktop/Sudee/SEM%207/final-year-project/Architecture.md), the project abstract/presentation, and the IEEE TSE 2021 base paper. Every UML element in `Project-UML.mdj` is derived strictly from these documented specifications without inventing unimplemented details.
+> **No application source code exists yet.** The repository is currently in **Phase 0 (System Design & Specification)**, defined by [PRD.md](../../PRD.md), [Architecture.md](../../Architecture.md), the project abstract/presentation, and the IEEE TSE 2021 base paper. Every UML element in `Project-UML.mdj` is derived strictly from these documented specifications without inventing unimplemented details.
 
 ---
 
@@ -18,7 +18,7 @@
 | Layer | Status in Project | Documented Details |
 | :--- | :--- | :--- |
 | **Frontend Architecture** | Not applicable / None | This is a headless CI/CD **GitHub Action** and **Local CLI** tool; user-facing feedback is delivered inside GitHub Pull Request inline review comments, PR summary comments, and commit status checks. |
-| **Backend / Core Engine** | Designed (`Architecture.md`) | Single-package TypeScript (Node.js 18+) engine (`src/engine.ts`) orchestrating Diff Analysis, TS Compiler API AST Mapping, Recursive Arid-Node Filtering, Mutant Generation (`AOR`, `ROR`, `LCR`, `UOI`, `SBR`, `BOUNDARY`), Operator Prioritization, Per-Test Coverage Selection, Parallel Sandbox Execution, and PR Reporting. |
+| **Backend / Core Engine** | Designed (`Architecture.md`) | Single-package TypeScript (Node.js 18+) engine (`src/core/engine.ts` and 5 modules `src/modules/01-diff-ast` through `05-runner-reporter`) orchestrating Diff Analysis, TS Compiler API AST Mapping, Recursive Arid-Node Filtering, Mutant Generation (`AOR`, `ROR`, `LCR`, `UOI`, `SBR`, `BOUNDARY`), Operator Prioritization, Per-Test Coverage Selection, Parallel Sandbox Execution, and PR Reporting. |
 | **Database / Persistence** | File-based JSON (No RDBMS) | No relational database. Operator usefulness history is persisted in `.diff-mutate/operator-stats.json` (plus GitHub Actions Cache/Artifacts), and run results are emitted as structured `PRReport` JSON. The ERD in `Project-UML.mdj` models this logical schema (`PR_RUN`, `CHANGED_RANGE`, `MUTANT`, `MUTANT_RESULT`, `OPERATOR_STATS`). |
 | **API Endpoints** | Outbound REST client only | No inbound HTTP API server. Integrates outbound with the **GitHub REST API** via `@actions/github` (`octokit.rest.pulls.createReview`, sticky PR summary comment, status check). |
 | **Auth & Authorization** | GitHub Actions Token | Relies on GitHub Actions `GITHUB_TOKEN` (or repo-scoped PAT) for reading PR context and posting review comments/checks. |
